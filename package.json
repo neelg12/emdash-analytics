@@ -1,0 +1,57 @@
+{
+  "name": "@incsub/emdash-analytics",
+  "version": "0.1.0",
+  "description": "Google Analytics (GA4) injection plugin for EmDash CMS with an admin UI. Paste your GA4 Measurement ID in the EmDash admin, hit Save, and the tracking snippet lands in every public page's <head>. Changes apply on the next page load — no code edits, no Rebuild.",
+  "type": "module",
+  "exports": {
+    ".": {
+      "types": "./dist/index.d.ts",
+      "import": "./dist/index.js"
+    },
+    "./sandbox": {
+      "types": "./dist/sandbox-entry.d.ts",
+      "import": "./dist/sandbox-entry.js"
+    }
+  },
+  "files": [
+    "dist",
+    "README.md",
+    "CHANGELOG.md",
+    "LICENSE"
+  ],
+  "scripts": {
+    "build": "tsup",
+    "typecheck": "tsc --noEmit",
+    "prepublishOnly": "npm run build"
+  },
+  "peerDependencies": {
+    "emdash": ">=0.11.0"
+  },
+  "devDependencies": {
+    "tsup": "^8.0.0",
+    "typescript": "^5.0.0"
+  },
+  "keywords": [
+    "emdash",
+    "emdash-plugin",
+    "cms",
+    "analytics",
+    "google-analytics",
+    "ga4",
+    "wpmudev",
+    "wpmu-dev"
+  ],
+  "author": "WPMU DEV (Incsub) <https://wpmudev.com>",
+  "license": "MIT",
+  "repository": {
+    "type": "git",
+    "url": "https://github.com/neelg12/emdash-analytics.git"
+  },
+  "bugs": {
+    "url": "https://github.com/neelg12/emdash-analytics/issues"
+  },
+  "homepage": "https://github.com/neelg12/emdash-analytics#readme",
+  "engines": {
+    "node": ">=18"
+  }
+}
